@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Three readings at the same hour</title>
+    <style>
+      body { font: 16px/1.45 system-ui; color: #16253a; max-width: 680px; margin: 20px auto; }
+      h1 { font-size: 22px; margin: 0; }
+      p { margin: 6px 0 14px; }
+      output { font-weight: 600; }
+      footer { display: flex; justify-content: space-between; margin-top: 14px; }
+    </style>
+  </head>
+  <body>
+    <h1>Three readings at 09:00</h1>
+    <p>Move the pointer just left and right of 9. All three readings at 9 should stay selected.</p>
+    <canvas width="680" height="290" aria-label="Temperature readings by hour"></canvas>
+    <footer>
+      <output>Move the pointer over the chart</output>
+      <label><input id="reverse" type="checkbox"> Reverse hours</label>
+    </footer>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

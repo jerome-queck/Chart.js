@@ -1,0 +1,14 @@
+{
+  "name": "nearest-observations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite"
+  },
+  "dependencies": {
+    "chart.js": "4.6.4",
+    "vite": "6.4.6"
+  }
+}
